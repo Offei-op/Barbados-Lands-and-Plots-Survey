@@ -13,7 +13,7 @@ This solution provides a fully automated pipeline for digitizing legacy survey p
 ## 🏗️ 2. Architecture Diagram 
 The solution operates on two parallel streams that converge for the final output:
 
-![Architecture Diagram](path/to/your/image.png)
+![Architecture Diagram](https://github.com/Offei-op/Barbados-Lands-and-Plots-Survey/blob/main/Picture1.png)
 
 ### 🚀 Pipeline Design:
 * **Stream A (Semantic Extraction)**: Input Image ➡️ Fine-tuned Qwen3-VL (8B) ➡️ JSON Metadata.
